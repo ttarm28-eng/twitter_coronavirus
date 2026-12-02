@@ -8,7 +8,7 @@ This project analyzes a Twitter dataset from 2020 to track how COVID-related has
 
 The 10 languages with the highest tweet counts using the English hashtag.
 
-![Top languages using #coronavirus](combined.lang.coronavirus.png)
+![Top languages using #coronavirus](img/combined.lang.coronavirus.png)
 
 ---
 
@@ -16,7 +16,7 @@ The 10 languages with the highest tweet counts using the English hashtag.
 
 The 10 languages with the highest tweet counts using the Korean hashtag.
 
-![Top languages using the Korean coronavirus hashtag](combined.lang.코로나바이러스.png)
+![Top languages using the Korean coronavirus hashtag](img/combined.lang.코로나바이러스.png)
 
 ---
 
@@ -24,7 +24,7 @@ The 10 languages with the highest tweet counts using the Korean hashtag.
 
 The 10 countries with the highest tweet counts using the English hashtag.
 
-![Top countries using #coronavirus](combined.country.coronavirus.png)
+![Top countries using #coronavirus](img/combined.country.coronavirus.png)
 
 ---
 
@@ -32,7 +32,7 @@ The 10 countries with the highest tweet counts using the English hashtag.
 
 The 10 countries with the highest tweet counts using the Korean hashtag.
 
-![Top countries using the Korean coronavirus hashtag](combined.country.코로나바이러스.png)
+![Top countries using the Korean coronavirus hashtag](img/combined.country.코로나바이러스.png)
 
 ---
 
